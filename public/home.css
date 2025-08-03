@@ -16,21 +16,28 @@ html, body {
 }
 
 nav {
-    height: 50px;
+    height: 60px;
     width: 100%;
-    background-color: rgb(3, 3, 61);
+    background-color: rgb(231, 231, 238);
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 20px;
 }
+.Logo {
+  font-size: 1.8rem;
+  font-family: 'Dancing Script', cursive;
+  font-weight: bold;
+  color: #1a1a1a;
+}
 
 nav a {
     text-decoration: none;
-    color: white;
-    border: 2px solid rgb(255, 251, 251);
+    color: rgb(17, 15, 15);
+    border: 2px solid rgb(17, 17, 17);
     padding: 5px 10px;
     border-radius: 10px;
+
 }
 .texts{
     color: white;
@@ -66,7 +73,7 @@ nav a {
 .container .card {
     height: 400px;
     width: 300px;
-    border: 2px solid black;
+    border: 2px solid rgb(129, 125, 125);
     padding: 5px;
     border-radius: 10px;
 }

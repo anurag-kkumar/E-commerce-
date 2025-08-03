@@ -28,7 +28,7 @@ html, body {
 .main .left {
     width: 50%;
     height: 100%;
-    background-color: rgb(182, 204, 204);
+    background-color: rgb(255, 255, 255);
     object-fit: cover;
 }
 
@@ -41,7 +41,7 @@ html, body {
 .main .right {
     width: 50%;
     height: 100%;
-    background-color: antiquewhite;
+   background: linear-gradient(281deg, rgb(0, 166, 255) 9%, rgba(243, 243, 243, 1) 100%);
     padding: 10px;
 }
 

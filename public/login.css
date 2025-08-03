@@ -2,6 +2,7 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
+    
 }
 
 
@@ -12,16 +13,22 @@ html, body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+     background: linear-gradient(176deg, rgba(0, 0, 255, 1) 0%, rgba(238, 130, 238, 1) 100%);
+
+
 }
 
 
 form {
+
     width: 350px;
-    border: 2px solid black;
+    border: 2px solid rgb(27, 30, 197);
     display: flex;
     flex-direction: column;
     padding: 20px; 
     border-radius: 15px;  
+    color: azure;
+   background: radial-gradient(circle at 49% 44%, rgba(6, 6, 185, 0.98) 80%, rgba(10, 10, 149, 0.98) 92%, rgba(10, 10, 149, 0.98) 92%);
 }
 
 form input {

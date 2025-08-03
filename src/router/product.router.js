@@ -24,15 +24,14 @@ router.get("/update/:id", async (req, res) => {
 
 // Handle update
 router.post("/update/:id", upload.single("image"), async (req, res) => {
-  const { title, content, categories } = req.body;
+  const { title, description, category, price } = req.body;
   const productId = req.params.id;
-
-  const categoryArray = categories ? categories.split(",").map(cat => cat.trim()) : [];
 
   const updateData = {
     title,
-    content,
-    categories: categoryArray,
+    description,
+    category,
+    price
   };
 
   if (req.file) {
@@ -70,9 +69,7 @@ router.get("/add", (req, res) => {
 
 // Handle new post
 router.post("/add", upload.single("image"), async (req, res) => {
-  const { title, content, categories } = req.body;
-
-  const categoryArray = categories ? categories.split(",").map(cat => cat.trim()) : [];
+  const { title, description, category, price } = req.body;
 
   const imagekit = new ImageKit({
     publicKey: process.env.PUBLIC_KEY,
@@ -89,9 +86,10 @@ router.post("/add", upload.single("image"), async (req, res) => {
 
   const product = await productModel.create({
     title,
-    content,
-    categories: categoryArray,
-    image: result.url,
+    description,
+    category,
+    price,
+    image: result.url, // ✅ fixed: replaced undefined imageUrl with result.url
   });
 
   res.redirect("/home");

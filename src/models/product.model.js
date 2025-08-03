@@ -1,27 +1,23 @@
 const mongoose = require("mongoose")
 
 const productSchema = new mongoose.Schema({
-   title: {
-        type: String,
-        required: true,
-        trim: true
+    title : {
+        type : String
     },
-    image: {
-        type: String
+    image : {
+        type : String
     },
-    categories: {
-        type: [String], // Array to store multiple categories
-        default: []
+    category : {
+        type : String
     },
-    content: {
-        type: String,
-        required: true
+    price : {
+        type : String
     },
-    createdAt: {
-        type: Date,
-        default: Date.now
+    description : {
+        type : String
     }
-});
+
+})
 
 const productModel = mongoose.model("product", productSchema)
 

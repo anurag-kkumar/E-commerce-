@@ -7,31 +7,22 @@
     <link rel="stylesheet" href="/productDetail.css">
 </head>
 <body>
-  <div class="main">
-    <div class="left">
-      <img src="<%= product.image %>" alt="Blog Image" />
+    <div class="main">
+        <div class="left">
+            <img src="<%= product.image %>" alt="">
+        </div>
+        <div class="right">
+            <div class="top" ><br>
+                <h1 style="color: rgb(33, 35, 35); margin: 10px;"> Product name : <%= product.title %></h1><br><br>
+                <p style="color: rgb(33, 35, 35);margin: 10px;">Product description : <%= product.description %></p><br>
+                <h1 style="color:rgb(33, 35, 35);margin: 10px;">Product category : <%= product.category %></h1><br>
+                <h2 style="color: rgb(33, 35, 35);margin: 10px;"> Price : <%= product.price %></h2>
+            </div>
+            <div class="bottom">
+                <button style="background-color: rgb(14, 14, 114);"><a href="/products/update/<%= product._id %> " style="color: azure;">Update</a></button>
+                <button style="background-color: rgb(14, 14, 114);"><a href="/products/delete/<%= product._id %>" style="color: azure;" >Delete</a></button>
+            </div>
+        </div>
     </div>
-    <div class="right">
-      <div class="top"><br>
-        <h1><%= product.title %></h1><br><br>
-
-        <!-- Content/Description -->
-        <p><%= product.content %></p><br>
-
-        <!-- Categories -->
-        <h3>
-          Categories:
-          <% product.categories.forEach(cat => { %>
-            <span class="category"><%= cat %></span>
-          <% }); %>
-        </h3><br>
-      </div>
-
-      <div class="bottom">
-        <button><a href="/products/update/<%= product._id %>">Update</a></button>
-        <button><a href="/products/delete/<%= product._id %>">Delete</a></button>
-      </div>
-    </div>
-  </div>
-</body>
+</body> 
 </html>
